@@ -94,6 +94,44 @@
               },
               "blocks": {}
             },
+            "button_6EbPdH": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "White",
+                "link": "shopify://products/white-short-sleeve-t-shirt",
+                "open_in_new_tab": false,
+                "style_class": "button-custom",
+                "custom_button_background": "#f5f5f3",
+                "custom_button_text": "#181818",
+                "custom_button_border": "#c7c7c7",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
+            "button_jTq8hg": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Black",
+                "link": "shopify://products/black-long-sleeve-t-shirt",
+                "open_in_new_tab": false,
+                "style_class": "button-custom",
+                "custom_button_background": "#181818",
+                "custom_button_text": "#f5f5f3",
+                "custom_button_border": "#c7c7c7",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
             "price_a7krng": {
               "type": "price",
               "settings": {
@@ -157,6 +195,7 @@
                 "stacking": false,
                 "text_color": "",
                 "show_pickup_availability": false,
+                "show_physical_stores": true,
                 "gift_card_form": true,
                 "recipient_button_style": "default",
                 "recipient_button_background": "{{ settings.color_palette.background }}",
@@ -379,6 +418,8 @@
           },
           "block_order": [
             "text_9WaLn7",
+            "button_6EbPdH",
+            "button_jTq8hg",
             "price_a7krng",
             "divider_HrJgFt",
             "variant_picker_R3rGDr",
@@ -494,6 +535,7 @@
                 "border_opacity": 100,
                 "border_color": "",
                 "border_radius": 0,
+                "link": "",
                 "open_in_new_tab": false,
                 "padding-block-start": 2,
                 "padding-block-end": 0,
@@ -532,6 +574,7 @@
                     "border_opacity": 100,
                     "border_color": "",
                     "border_radius": 0,
+                    "link": "",
                     "open_in_new_tab": false,
                     "padding-block-start": 0,
                     "padding-block-end": 0,
@@ -623,6 +666,7 @@
                     "border_opacity": 100,
                     "border_color": "",
                     "border_radius": 0,
+                    "link": "",
                     "open_in_new_tab": false,
                     "padding-block-start": 0,
                     "padding-block-end": 0,
