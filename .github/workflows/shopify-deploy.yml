@@ -59,4 +59,5 @@ jobs:
           shopify theme push \
             --store "$SHOPIFY_FLAG_STORE" \
             --theme "$SHOPIFY_THEME_ID" \
-            --path .
+            --path . \
+            --allow-live
