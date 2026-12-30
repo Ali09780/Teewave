@@ -51,10 +51,10 @@ jobs:
 
       - name: Deploy theme to Shopify
         env:
-          SHOPIFY_CLI_THEME_TOKEN: shptka_7c7f8b6403ffb60d619964b85d4c98b0
-          SHOPIFY_FLAG_STORE: 11skci-5a.myshopify.com
+          SHOPIFY_CLI_THEME_TOKEN: ${{ secrets.SHOPIFY_CLI_THEME_TOKEN }}
+          SHOPIFY_FLAG_STORE: ${{ secrets.SHOPIFY_FLAG_STORE }}
           SHOPIFY_FLAG_NO_INPUT: "1"
-          SHOPIFY_THEME_ID: 193282375791 
+          SHOPIFY_THEME_ID: ${{ secrets.SHOPIFY_THEME_ID }}
         run: |
           shopify theme push \
             --store "$SHOPIFY_FLAG_STORE" \
